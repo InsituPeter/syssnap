@@ -1,0 +1,4 @@
+*.exe
+*.o
+gcc_*.txt
+test.c
